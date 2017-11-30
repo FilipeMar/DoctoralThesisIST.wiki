@@ -17,3 +17,13 @@ Declara-se `\newacronym{hello}{hw}{hello world}`. No texto, usa-se \gls{hello}.
 Pode-se também usar o ambiente de matemática.
 Por exemplo, declara-se `\newacronym{cophp}{$COP_{HP}$}{Heat Pump Coefficient of Performance}`. No texto, usa-se \gls{cophp}.
 
+## Construção dos glossários
+
+Para a listagem dos glossários, o documento tem de ser compilado da seguinte forma.
+Na linha de comandos:
+
+1. `latex tese`
+
+2. `makeglossaries tese`
+
+3. `latex tese`
