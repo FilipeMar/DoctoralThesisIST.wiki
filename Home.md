@@ -41,9 +41,7 @@ Os ficheiros `00.listofsymbols.sty` e `00.symlist.sty` definem mais comandos ext
 Ver [Wiki LaTeX Floats,_Figures_and_Captions.](https://en.wikibooks.org/wiki/LaTeX/Floats,_Figures_and_Captions)
 
 
-#### Glossário / Notação / Acrónimos
-
-Ver [Wiki LaTeX Glossary.](https://en.wikibooks.org/wiki/LaTeX/Glossary)
+#### [Glossários / Acrónimos / Notação](https://github.com/FilipeMar/ThesisIST/wiki/Glossário---Acrónimos---Notação)
 
 #### Unidades
 
