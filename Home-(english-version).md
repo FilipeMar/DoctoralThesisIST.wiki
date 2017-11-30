@@ -34,9 +34,7 @@ The files `00.listofsymbols.sty` e `00.symlist.sty` define more extra commands.
 * [Wiki LaTeX Floats,_Figures_and_Captions.](https://en.wikibooks.org/wiki/LaTeX/Floats,_Figures_and_Captions)
 
 
-#### Glossary / Notation / Acronyms
-
-* [Wiki LaTeX Glossary.](https://en.wikibooks.org/wiki/LaTeX/Glossary)
+#### [Glossaries / Acronyms / Notations](https://github.com/FilipeMar/ThesisIST/wiki/Glossaries---Acronyms---Notation)
 
 #### Units
 
