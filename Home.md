@@ -1,4 +1,6 @@
-Welcome to the ThesisIST wiki!
+Bem-vindo ao wiki do ThesisIST!
+
+Welcome to the ThesisIST wiki! To read it in english, please start [here](https://github.com/FilipeMar/ThesisIST/blob/master/README.EN.md ).
 
 
 ThesisIST
