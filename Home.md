@@ -10,11 +10,6 @@ Template de LaTex para Tese de Doutoramento no Instituto Superior Técnico. Este
 
 Último registo de submissão de tese baseada neste template: Julho de 2017.
 
-Este template deriva do template para teses de mestrado disponível em
-https://github.com/themiguelamador/ThesisIST/
-
-*Read this in other languages*: [English](https://github.com/FilipeMar/ThesisIST/blob/master/README.EN.md ).
-
 Tese em Português
 ----------------
 
@@ -26,9 +21,9 @@ No caso de a tese ser escrita em português, o ficheiro principal tese.tex deve 
 
 * selecção da linguagem após o %% Use Main document Language -> \selectlanguage{portuguese}
 
-*No caso de ser escrita em inglês, ver a versão deste documento em* [English](https://github.com/FilipeMar/ThesisIST/blob/master/README.EN.md ).
-
 Tens de editar a [capa](https://github.com/FilipeMar/ThesisIST/blob/master/0.Inicio/1.cover_PT_draft.tex) e adicionar a informação pessoal nos espaços respectivos no [main file](https://github.com/FilipeMar/ThesisIST/blob/master/tese.tex).
+
+*No caso de ser escrita em inglês, ver a versão deste documento em* [English](https://github.com/FilipeMar/ThesisIST/wiki/Home-(english-version) ).
 
 LaTeX Packages
 --------------
