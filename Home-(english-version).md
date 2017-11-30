@@ -5,10 +5,6 @@ LaTeX template for Doctoral / Phd Thesis at Instituto Superior Técnico (Univers
 
 Last registed submission based on this template: July, 2017.
 
-This template is a fork of the Master Thesis template available in
-https://github.com/themiguelamador/ThesisIST/
-
-
 Thesis in English
 ----------------
 
