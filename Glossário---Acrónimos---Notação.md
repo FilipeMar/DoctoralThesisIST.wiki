@@ -22,8 +22,8 @@ Por exemplo, declara-se `\newacronym{cophp}{$COP_{HP}$}{Heat Pump Coefficient of
 Para a listagem dos glossários, o documento tem de ser compilado da seguinte forma.
 Na linha de comandos:
 
-1. `latex tese`
+1. `pdflatex tese`    (nota que o uso do comando `latex` retorna erro devido ao uso de imagens em pdf)
 
 2. `makeglossaries tese`
 
-3. `latex tese`
+3. `pdflatex tese`   (repetir enquanto necessário)
