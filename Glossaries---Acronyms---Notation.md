@@ -22,8 +22,9 @@ For instance, you can declare `\newacronym{cophp}{$COP_{HP}$}{Heat Pump Coeffici
 To correctly list the glossaries, the document must be compiled as follows.
 In the command line:
 
-1. `latex tese`
+1. `pdflatex tese`   (note that using `latex` results in an error due to the use of pdf images)
 
 2. `makeglossaries tese`
 
-3. `latex tese`
+3. `pdflatex tese` (repeat as needed)
+
