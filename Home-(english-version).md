@@ -10,11 +10,11 @@ Thesis in English
 
 When the thesis is written in english, the main file tese.tex must have:
 
-* version of the style file: \documentclass[defaultstyle,10pt,master,Helvetica]{01.thesis}
+* version of the style file: `\documentclass[defaultstyle,10pt,master,Helvetica]{01.thesis}`
 
-* version of the cover in english: \input{0.Inicio/1.cover_EN_draft.tex}
+* version of the cover in english: `\input{0.Inicio/1.cover_EN_draft.tex}`
 
-* apropriate selection of the language after %% Use Main document Language -> \selectlanguage{english}
+* apropriate selection of the language after `%% Use Main document Language` -> `\selectlanguage{english}`
 
 You need to edit the [cover](https://github.com/FilipeMar/ThesisIST/blob/master/0.Inicio/1.cover_EN_draft.tex) and the personal info in the [main file](https://github.com/FilipeMar/ThesisIST/blob/master/tese.tex).
 
