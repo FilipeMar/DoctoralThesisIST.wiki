@@ -79,8 +79,8 @@ In the command line:
 For large lists of acronyms or notation, with lots of entries in the text, this commands sequence can be repeated until you obtain the complete listing with the desired order. 
 
 Using **_makeindex_** to order the list:
-* Glossaries: `makeindex -s filename.ist -t filename.glg -o filename.gls filename.glo`
-* List of Acronyms: `makeindex -s filename.ist -t filename.alg -o filename.acr filename.acn`
+* Glossaries: `makeindex -s tese.ist -t tese.glg -o tese.gls tese.glo`
+* List of Acronyms: `makeindex -s tese.ist -t tese.alg -o tese.acr tese.acn`
 
 Using **_xindy_** to order the list:
 ```
