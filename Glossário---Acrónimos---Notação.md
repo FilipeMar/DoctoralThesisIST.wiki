@@ -2,7 +2,7 @@
 # Glossário
 
 O [wikibooks sobre LaTeX explica como construir uma lista de termos no documento](https://en.wikibooks.org/wiki/LaTeX/Glossary).
-Outro link com uma explicação detalhada de como usar o pacote glossaries é [esta entrada do texblog](http://texblog.org/2014/01/15/glossary-and-list-of-acronyms-with-latex/).
+Outro link que explica como usar o pacote glossaries é [esta entrada do texblog](http://texblog.org/2014/01/15/glossary-and-list-of-acronyms-with-latex/).
 
 O pacote glossaries facilita a criação de listas e automatiza a formatação.
 Para informação detalhada, ler a [Documentação do pacote glossaries](https://www.ctan.org/pkg/glossaries).
@@ -84,8 +84,8 @@ Na linha de comandos:
 Para grandes listas de acrónimos e notação, com muitas entradas no texto, esta sequência de comandos pode ter de ser repetida várias vezes até se conseguir obter a listagem completa ordenada. 
 
 Usar o **_makeindex_** na ordenação da lista:
-* Glossário: `makeindex -s filename.ist -t filename.glg -o filename.gls filename.glo`
-* Lista de Acrónimos: `makeindex -s filename.ist -t filename.alg -o filename.acr filename.acn`
+* Glossário: `makeindex -s tese.ist -t tese.glg -o tese.gls tese.glo`
+* Lista de Acrónimos: `makeindex -s tese.ist -t tese.alg -o tese.acr tese.acn`
 
 Usar o **_xindy_** na ordenação da lista:
 ```
