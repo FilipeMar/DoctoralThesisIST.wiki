@@ -36,10 +36,7 @@ Podes editá-lo para acrescentar os teus comandos personalizados.
 
 Os ficheiros `00.listofsymbols.sty` e `00.symlist.sty` definem mais comandos extra.
 
-#### Figures, Floats, and Captions
-
-Ver [Wiki LaTeX Floats,_Figures_and_Captions.](https://en.wikibooks.org/wiki/LaTeX/Floats,_Figures_and_Captions)
-
+#### [Figuras, _Floats_, e Legendas (Captions)](https://en.wikibooks.org/wiki/LaTeX/Floats,_Figures_and_Captions)
 
 #### [Glossários / Acrónimos / Notação](https://github.com/FilipeMar/ThesisIST/wiki/Glossário---Acrónimos---Notação)
 
