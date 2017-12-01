@@ -29,10 +29,7 @@ You can edit it to add your own custom commands.
 
 The files `00.listofsymbols.sty` e `00.symlist.sty` define more extra commands.
 
-#### Figures, Floats, and Captions
-
-* [Wiki LaTeX Floats,_Figures_and_Captions.](https://en.wikibooks.org/wiki/LaTeX/Floats,_Figures_and_Captions)
-
+#### [Figures, Floats, and Captions](https://en.wikibooks.org/wiki/LaTeX/Floats,_Figures_and_Captions)
 
 #### [Glossaries / Acronyms / Notations](https://github.com/FilipeMar/ThesisIST/wiki/Glossaries---Acronyms---Notation)
 
