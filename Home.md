@@ -15,11 +15,11 @@ Tese em Português
 
 No caso de a tese ser escrita em português, o ficheiro principal tese.tex deve ter:
 
-* versão do ficheiro de estilo em português: \documentclass[defaultstyle,10pt,master,Helvetica]{01.thesis_pt}
+* versão do ficheiro de estilo em português: `\documentclass[defaultstyle,10pt,master,Helvetica]{01.thesis_pt}`
 
-* versão da capa em português: \input{0.Inicio/1.cover_PT_draft.tex}
+* versão da capa em português: `\input{0.Inicio/1.cover_PT_draft.tex}`
 
-* selecção da linguagem após o %% Use Main document Language -> \selectlanguage{portuguese}
+* selecção da linguagem após o `%% Use Main document Language` -> `\selectlanguage{portuguese}`
 
 Tens de editar a [capa](https://github.com/FilipeMar/ThesisIST/blob/master/0.Inicio/1.cover_PT_draft.tex) e adicionar a informação pessoal nos espaços respectivos no [main file](https://github.com/FilipeMar/ThesisIST/blob/master/tese.tex).
 
