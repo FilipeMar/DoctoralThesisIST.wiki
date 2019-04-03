@@ -38,11 +38,32 @@ A cada secção é associado um glossário próprio, declarado no início do fic
 ```
 A adição de glossários pode ser feita com a adição da declaração de novo glossário à secção respectiva do ficheiro [Notation-List.tex](https://github.com/FilipeMar/ThesisIST/blob/master/00.Definitions/Notation-List.tex), cujo a linha de código tem o formato:
 ```LaTeX
-\newglossary*{label}{title}
+\newglossary*{referência}{título}
 ```
 Note-se que ao comentar a declaração de um glossário desnecessário, exige que se comente a declaração de todas as entradas de notação que lhe estão associadas. 
 
-### Antigo Formato de Notação:
+As entradas de notação são declaradas como
+```LaTeX
+\newglossaryentry{referência}{ 
+name={<símbolo ou letra a aparecer>}, 
+description={Descrição [Unidades]}, 
+type=<nome do glossário>}
+```
+Por exemplo,
+```LaTeX
+\newglossaryentry{A}{ 
+name={\ensuremath{A}}, 
+description={Cross-sectional area [\si{\meter\squared}]}, 
+type=latinletters}
+```
+No texto, usa-se `\gls{A}`.
+
+O ficheiro contém uma série de entradas de notação que podem ser usadas como exemplo.
+
+#### Antigo Formato de Notação:
+
+Opcionalmente, é possível seleccionar o formato de notação antigo, comentando a secção referente a Notation-List.tex e descomentando a secção referente a Notation-List_opt.tex.
+
 A notação prevê a possibilidade de 5 secções: Letras Latinas (latinletters), Letras Gregas (greekletters), Índices (subscripts), Taxas (Rates), Razões / Grandezas Adimensionais (Ratios), no código como (versão portuguesa comentada):
 
 ```LaTeX
@@ -86,7 +107,7 @@ No texto, usa-se `\gls{A}`.
 ## Construção dos glossários
 
 Para a listagem dos glossários, o documento tem de ser compilado da seguinte forma.
-Na linha de comandos:
+Na linha de comandos, na pasta com o ficheiro tese.tex:
 
 1. `pdflatex tese`    (nota que o uso do comando `latex` retorna erro devido ao uso de imagens em pdf)
 
@@ -94,7 +115,9 @@ Na linha de comandos:
 
 3. `pdflatex tese`   (repetir enquanto necessário)
 
-Para grandes listas de acrónimos e notação, com muitas entradas no texto, esta sequência de comandos pode ter de ser repetida várias vezes até se conseguir obter a listagem completa ordenada. 
+Para grandes listas de acrónimos e notação, com muitas entradas no texto, esta sequência de comandos pode ter de ser repetida várias vezes até se conseguir obter a listagem completa ordenada.
+
+Por defeito, este template usa o *xindy* para ordenação da lista. No entanto, outros programas podem ser usados. 
 
 Usar o **_makeindex_** na ordenação da lista:
 * Glossário: `makeindex -s tese.ist -t tese.glg -o tese.gls tese.glo`
