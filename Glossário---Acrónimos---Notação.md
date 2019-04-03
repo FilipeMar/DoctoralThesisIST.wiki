@@ -62,7 +62,12 @@ O ficheiro contém uma série de entradas de notação que podem ser usadas como
 
 #### Antigo Formato de Notação:
 
-Opcionalmente, é possível seleccionar o formato de notação antigo, comentando a secção referente a Notation-List.tex e descomentando a secção referente a Notation-List_opt.tex.
+Opcionalmente, é possível seleccionar o formato de notação antigo, comentando a secção referente a Notation-List.tex e descomentando a secção referente a Notation-List_opt.tex, no ficheiro [8.Notation.tex](https://github.com/FilipeMar/ThesisIST/blob/master/0.Inicio/8.Notation.tex).
+
+A impressão do glossário e respectivas subsecções é feita com
+```LaTeX
+\printglossary[style=mylist,title=Notation]
+``` 
 
 A notação prevê a possibilidade de 5 secções: Letras Latinas (latinletters), Letras Gregas (greekletters), Índices (subscripts), Taxas (Rates), Razões / Grandezas Adimensionais (Ratios), no código como (versão portuguesa comentada):
 
@@ -117,7 +122,18 @@ Na linha de comandos, na pasta com o ficheiro tese.tex:
 
 Para grandes listas de acrónimos e notação, com muitas entradas no texto, esta sequência de comandos pode ter de ser repetida várias vezes até se conseguir obter a listagem completa ordenada.
 
-Por defeito, este template usa o *xindy* para ordenação da lista. No entanto, outros programas podem ser usados. 
+Por defeito, este template usa o *xindy* para ordenação da lista. No entanto, outros programas podem ser usados (secção abaixo). 
+
+## Personalização dos glossários
+
+Por defeito, o pacote é carregado com
+```LaTeX
+\usepackage[acronym,xindy]{glossaries}
+``` 
+
+### Ordenação da lista
+
+Para seleccionar outro programa de ordenação da lista e usar `makeglossaries` na compilação, substituir *xindy* pelo nome abaixo.
 
 Usar o **_makeindex_** na ordenação da lista:
 * Glossário: `makeindex -s tese.ist -t tese.glg -o tese.gls tese.glo`
@@ -132,3 +148,6 @@ xindy  -L portuguese -C utf8 -I xindy -M tese -t tese.alg
 xindy  -L portuguese -C utf8 -I xindy -M tese -t tese.nlg
      -o tese.not tese.ntn
 ```
+
+### Glossário sem números de página
+Adicionar `nonumberlist`
