@@ -6,6 +6,8 @@
 
 [Unidades](https://github.com/FilipeMar/ThesisIST/wiki/Unidades)
 
+[Comandos LaTeX definidos neste template](https://github.com/FilipeMar/Doctoral-Thesis-IST/wiki/Comandos-Especiais)
+
 # English
 
 [Home](https://github.com/FilipeMar/ThesisIST/wiki/Home-(english-version))
