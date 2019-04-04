@@ -21,7 +21,9 @@ No caso de a tese ser escrita em português, o ficheiro principal tese.tex deve 
 
 * selecção da linguagem após o `%% Use Main document Language` -> `\selectlanguage{portuguese}`
 
-Tens de editar a [capa](https://github.com/FilipeMar/ThesisIST/blob/master/0.Inicio/1.cover_PT_draft.tex) e adicionar a informação pessoal nos espaços respectivos no [main file](https://github.com/FilipeMar/ThesisIST/blob/master/tese.tex).
+É necessário editar a [capa](https://github.com/FilipeMar/ThesisIST/blob/master/0.Inicio/1.cover_PT_draft.tex) e adicionar a informação pessoal nos espaços respectivos no [main file](https://github.com/FilipeMar/ThesisIST/blob/master/tese.tex).
+
+É conveniente editar os detalhes do *pdf* no ficheiro [packages.tex](https://github.com/FilipeMar/ThesisIST/blob/master/00.Definitions/packages.tex), nomeadamente: *pdftitle* com o título da tese, *pdfauthor* e *pdfcreator* com o nome do autor, e *pdfsubject* com {Doctoral Thesis in *\<Área de estudo\>* Engineering}
 
 *No caso de ser escrita em inglês, ver a versão deste documento em* [English](https://github.com/FilipeMar/ThesisIST/wiki/Home-(english-version) ).
 
@@ -29,7 +31,7 @@ LaTeX Packages
 --------------
 
 O ficheiro [`00.Definitions/packages.tex`](https://github.com/FilipeMar/ThesisIST/blob/master/00.Definitions/packages.tex) contém os pacotes usados pelo template.
-Podes edita-lo para acrescentar pacotes extra consoante as tuas necessidades.
+Podes editá-lo para acrescentar pacotes extra consoante as tuas necessidades.
 
 O ficheiro [`00.extra_functions.sty`](https://github.com/FilipeMar/ThesisIST/blob/master/00.extra_functions.sty) contém a definição de alguns comandos extra personalizados.
 Podes editá-lo para acrescentar os teus comandos personalizados.
