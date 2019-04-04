@@ -1,6 +1,6 @@
-Bem-vindo ao wiki do ThesisIST!
+Bem-vindo ao wiki do Doctoral-Thesis-IST!
 
-Welcome to the ThesisIST wiki! To read it in english, please start [here](https://github.com/FilipeMar/ThesisIST/wiki/Home-(english-version) ).
+Welcome to the Doctoral-Thesis-IST wiki! To read it in english, please start [here](https://github.com/FilipeMar/ThesisIST/wiki/Home-(english-version) ).
 
 
 ThesisIST
